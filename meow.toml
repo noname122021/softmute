@@ -1,0 +1,27 @@
+[project]
+name = "softmute"
+archs = ["armv7"]
+min_ios = "4.3"
+sdk = "6.1"
+
+[[project.tree]]
+from = "layout/Library"
+to = "Library"
+
+[product.SoftMute]
+kind = "tweak"
+src = ["Tweak.xm"]
+cflags = ["-I${MEOW_HEADERS}", "-F${MEOW_VENDOR_LIB}"]
+frameworks = ["UIKit", "Foundation", "CoreFoundation", "CydiaSubstrate"]
+ldflags = ["-F${MEOW_VENDOR_LIB}", "-lobjc"]
+filter_bundles = ["com.apple.springboard"]
+
+[package]
+id = "com.noname122021.softmute"
+name = "SoftMute"
+version = "1.0.0"
+description = "Ignore broken hardware mute switch and control silent mode in Settings (iOS 4.3-7.x)."
+maintainer = "noname122021"
+author = "noname122021"
+section = "Tweaks"
+depends = "mobilesubstrate, preferenceloader"

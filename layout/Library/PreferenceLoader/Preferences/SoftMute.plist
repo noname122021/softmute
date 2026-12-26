@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>entry</key>
+	<dict>
+		<key>cell</key>
+		<string>PSLinkCell</string>
+		<key>label</key>
+		<string>SoftMute</string>
+	</dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Ignores the physical mute switch and controls silent mode in software.</string>
+			<key>label</key>
+			<string>Hardware Switch</string>
+		</dict>
+		<dict>
+			<key>PostNotification</key>
+			<string>com.noname122021.softmute.reload</string>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.noname122021.softmute</string>
+			<key>key</key>
+			<string>ignoreHardware</string>
+			<key>label</key>
+			<string>Ignore Hardware Switch</string>
+		</dict>
+		<dict>
+			<key>PostNotification</key>
+			<string>com.noname122021.softmute.reload</string>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.noname122021.softmute</string>
+			<key>key</key>
+			<string>silentMode</string>
+			<key>label</key>
+			<string>Silent Mode</string>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>SoftMute</string>
+</dict>
+</plist>
